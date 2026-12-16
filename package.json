@@ -99,8 +99,8 @@
   "dependencies": {
     "deepmerge": "^4.3.1",
     "proper-lockfile": "^4.1.2",
-    "schema-utils": "^4.8.3",
-    "tapable": "^2.3.4"
+    "schema-utils": "^4.8.7",
+    "tapable": "^2.3.6"
   },
   "peerDependencies": {
     "webpack": "^5.61.0"

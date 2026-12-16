@@ -197,10 +197,10 @@ importers:
         specifier: ^4.1.2
         version: 4.1.2
       schema-utils:
-        specifier: ^4.8.3
+        specifier: ^4.8.7
         version: 4.8.7(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.35)(uglify-js@3.19.3))
       tapable:
-        specifier: ^2.3.4
+        specifier: ^2.3.6
         version: 2.3.6
     devDependencies:
       '@commitlint/config-conventional':
