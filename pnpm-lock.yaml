@@ -199,7 +199,7 @@ importers:
         specifier: ^4.1.2
         version: 4.1.2
       schema-utils:
-        specifier: ^4.8.7
+        specifier: ^4.8.8
         version: 4.8.8(webpack@5.114.4(lightningcss@1.33.0)(postcss@8.5.35))
       tapable:
         specifier: ^2.3.6
