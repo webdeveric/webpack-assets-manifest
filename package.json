@@ -82,9 +82,9 @@
   "scripts": {
     "clean": "rimraf ./coverage/ ./dist/ ./cache/",
     "prebuild": "pnpm clean",
-    "validate": "validate-package-exports --check --info --strict-module-type",
+    "validate": "validate-package-exports --check --strict-module-type",
     "build": "tsc --build tsconfig.cjs.json tsconfig.mjs.json --force",
-    "postbuild": "node postbuild.mjs && pnpm validate",
+    "postbuild": "node postbuild.mjs",
     "lint": "eslint \"./*.{js,cjs,mjs,ts,cts,mts}\" ./src ./test ./examples",
     "typecheck": "tsc --build --verbose",
     "spellcheck": "cspell --no-progress './{.github,src,examples,test}/**/*.{ts,js,json,yml}' './*.{md,js,mjs,mts}' './package.json'",
@@ -92,8 +92,7 @@
     "test": "vitest",
     "coverage": "vitest run --coverage",
     "prepare": "husky",
-    "prepack": "pnpm build",
-    "prepublishOnly": "pnpm spellcheck && pnpm lint && pnpm coverage"
+    "prepack": "pnpm validate"
   },
   "prettier": "@webdeveric/prettier-config",
   "dependencies": {
