@@ -40,7 +40,7 @@
     "runtime": [
       {
         "name": "node",
-        "version": "^26.15.0",
+        "version": "^26.15.1",
         "onFail": "download"
       }
     ]
@@ -111,7 +111,7 @@
     "@types/proper-lockfile": "^4.1.4",
     "@types/tapable": "^2.3.0",
     "@types/webpack-sources": "^3.2.3",
-    "@typescript/native": "npm:typescript@^7.0.2",
+    "@typescript/native": "npm:typescript@^7.1.2",
     "@vitest/coverage-v8": "^5.1.2",
     "@webdeveric/eslint-config-ts": "^0.12.1",
     "@webdeveric/prettier-config": "^0.4.0",
@@ -129,17 +129,17 @@
     "file-loader": "^6.2.0",
     "fs-extra": "^11.4.1",
     "husky": "^9.1.7",
-    "lint-staged": "^17.7.0",
+    "lint-staged": "^17.7.1",
     "memfs": "^4.80.1",
     "mini-css-extract-plugin": "^2.10.2",
     "prettier": "^3.10.3",
-    "rimraf": "^6.1.5",
-    "sass-loader": "^17.1.1",
+    "rimraf": "^6.1.6",
+    "sass-loader": "^17.2.0",
     "semantic-release": "^25.0.9",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "validate-package-exports": "^1.7.2",
     "vitest": "^5.1.2",
-    "webpack": "^5.113.0",
+    "webpack": "^5.114.4",
     "webpack-dev-server": "^5.2.7",
     "webpack-subresource-integrity": "^5.1.0"
   }
