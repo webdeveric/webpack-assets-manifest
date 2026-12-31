@@ -47,6 +47,12 @@ jobs:
       - name: Build
         run: pnpm build
 
+      - name: Validate package exports
+        run: pnpm exec validate-package-exports --check --strict-module-type --reporter=github
+
+      - name: Test
+        run: pnpm coverage
+
   tests:
     needs: core
     name: Continuous Integration Tests
