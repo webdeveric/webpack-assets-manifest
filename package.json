@@ -15,6 +15,7 @@
     "name": "Eric King",
     "url": "http://webdeveric.com/"
   },
+  "funding": "https://github.com/sponsors/webdeveric",
   "homepage": "https://github.com/webdeveric/webpack-assets-manifest",
   "keywords": [
     "webpack-assets-manifest",
@@ -133,13 +134,13 @@
     "memfs": "^4.80.1",
     "mini-css-extract-plugin": "^2.10.2",
     "prettier": "^3.10.3",
-    "rimraf": "^6.1.6",
+    "rimraf": "^6.1.7",
     "sass-loader": "^17.2.0",
     "semantic-release": "^26.0.3",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "validate-package-exports": "^1.7.2",
     "vitest": "^5.1.2",
-    "webpack": "^5.114.4",
+    "webpack": "^5.114.5",
     "webpack-dev-server": "^5.2.7",
     "webpack-subresource-integrity": "^5.1.0"
   }

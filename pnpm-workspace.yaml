@@ -19,6 +19,7 @@ minimumReleaseAgeExcludePrune: true
 minimumReleaseAgeStrict: true
 
 overrides:
+  glob@>=9.2.0 <15.0.14: ^15.0.14
   minimatch@>=7.0.0 <11.0.1: ^11.0.1
   minimatch@>=7.4.0 <=11.0.7: ^11.0.8
   tar@<=8.2.0: ^8.2.1
